@@ -15,7 +15,10 @@
     "versions/v2/manuscript/verify.py": "a0b4d421ba979da64259b90e7fa7ef3f4152aecbb73ed0fdd2483ab168ea9681",
     "versions/v2/paper.json": "8572c52d02407ce7cb489b189c34f26c9b7546adfa135d0807aaf2537eb4d79d",
     "versions/v2/paper.pdf": "e942ec3e50473014eab69d1192e0ca42c3b8e9d0722071409eecf5117764a1fa",
-    "versions/v2/source.archive": "c6ec59a03b18b53642e22b15d1926677b8abdef80445d7309c322413a1ba2972"
+    "versions/v2/source.archive": "c6ec59a03b18b53642e22b15d1926677b8abdef80445d7309c322413a1ba2972",
+    "versions/v5/publication/paper.json": "40dec507132a613b0ca8bca0d521b7e36dec70041345edb3cffbf79e885cefe8",
+    "versions/v5/publication/paper.pdf": "856c07f46756a7fd9185c5054a9f0bb9c3a7024f14a53f0681dc3b5aab4d8929",
+    "versions/v5/publication/source.archive": "cf6e7d1921d6054a519401121c955096fd07ca3702e4349c8645daac7e0ca10b"
   },
   "source_commit": "9326139e2571bb2c5705d89fb4a7cb3b58abe55f",
   "work": "hexagon-perp-line-counterexamples"
