@@ -37,6 +37,8 @@ Original authors are listed above. Formalization contributors and attribution ar
 
 [中文阅读](https://papers.trureturing.org/10.5281-zenodo.23904467/hexagon-perp-line-counterexamples/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23904467/hexagon-perp-line-counterexamples/en/)
 
+[Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
+
 [Slides](https://papers.trureturing.org/10.5281-zenodo.23904467/hexagon-perp-line-counterexamples/slides/) ([sources](books/hexagon-perp-line-counterexamples/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23904467/hexagon-perp-line-counterexamples/films/) ([sources](books/hexagon-perp-line-counterexamples/films/))
 
 These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23904467/mathesis-materials.json).
